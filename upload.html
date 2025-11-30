@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Upload Artworks — ARTifacts</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Back Button -->
+<a href="index.html" class="back-btn" style="margin-bottom:20px;">← Back</a>
+
+<h1>Manage Artworks</h1>
+
+<div class="upload-container">
+
+  <label>Upload Artwork</label>
+  <input type="file" id="artInput" accept="image/*">
+
+  <button onclick="addArtwork()">Add Artwork</button>
+
+  <h2>Your Artworks</h2>
+  <div id="artList"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  displayArtworks();
+</script>
+
+</body>
+</html>

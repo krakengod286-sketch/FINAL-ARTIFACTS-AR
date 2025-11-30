@@ -1,0 +1,218 @@
+/* ========================================
+   ARTifacts — Global Black & White Theme
+   Clean • Professional • Minimalist
+======================================== */
+
+:root {
+  --bg: #ffffff;
+  --fg: #000000;
+  --border: #000000;
+  --radius: 8px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background: var(--bg);
+  color: var(--fg);
+  padding: 40px;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* -------------------------------
+   NAVIGATION BOX (index.html)
+-------------------------------- */
+.nav-box {
+  border: 2px solid var(--border);
+  padding: 30px;
+  border-radius: var(--radius);
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  max-width: 300px;
+}
+
+/* -------------------------------
+   LINKS & BUTTONS
+-------------------------------- */
+a, button {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+a:hover, button:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* BACK BUTTON STYLE */
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 14px;
+  font-weight: 600;
+  border-radius: var(--radius);
+}
+
+/* -------------------------------
+   INPUTS
+-------------------------------- */
+input[type="file"],
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  margin-top: 10px;
+  background: #fff;
+  color: #000;
+}
+
+/* -------------------------------
+   UPLOAD PAGE
+-------------------------------- */
+.upload-container {
+  max-width: 600px;
+}
+
+/* Artwork Cards */
+.card {
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+}
+
+/* -------------------------------
+   PROFILE PAGE
+-------------------------------- */
+.profile-container {
+  max-width: 500px;
+}
+
+.profile-pic-box {
+  border: 2px solid #000;
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#profilePic {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 2px solid #000;
+  margin-bottom: 10px;
+}
+
+/* -------------------------------
+   ARTIST PORTFOLIO (artist.html)
+-------------------------------- */
+.profile-display {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-display-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: var(--radius);
+  border: 2px solid #000;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.artist-bio {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #333;
+  font-size: 16px;
+}
+
+/* Artwork Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 2px solid #000;
+}
+
+/* -------------------------------
+   AR VIEWER (ar.html)
+-------------------------------- */
+#loading {
+  position: absolute;
+  top: 70px; /* below back button */
+  left: 20px;
+  background: #000;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  z-index: 999;
+}
+
+#ar-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.ar-btn {
+  background: #fff;
+  border: 2px solid #000;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.ar-btn:hover {
+  background: #000;
+  color: #fff;
+}

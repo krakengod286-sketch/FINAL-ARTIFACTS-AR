@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Artist Profile — ARTifacts</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Back Button -->
+<a href="index.html" class="back-btn" style="margin-bottom:20px;">← Back</a>
+
+<h1>Artist Profile</h1>
+
+<div class="profile-container">
+
+  <!-- Profile Picture Section -->
+  <div class="profile-pic-box">
+    <img id="profilePic" src="">
+    <input type="file" id="profilePicInput" accept="image/*">
+    <button onclick="saveProfilePic()">Save Profile Picture</button>
+  </div>
+
+  <!-- Name -->
+  <label>Artist Name</label>
+  <input type="text" id="artistName">
+
+  <!-- Bio -->
+  <label>Bio</label>
+  <textarea id="artistBio" rows="5"></textarea>
+
+  <button onclick="saveProfile()">Save Profile</button>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  loadProfile();
+</script>
+
+</body>
+</html>
